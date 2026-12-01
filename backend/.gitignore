@@ -1,6 +1,9 @@
 node_modules/
-civicfix.db
-civicfix.db-wal
-civicfix.db-shm
 .env
-
+data/
+uploads/*
+!uploads/.gitkeep
+*.db
+*.db-shm
+*.db-wal
+*.sqlite*
